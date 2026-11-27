@@ -1,6 +1,6 @@
 {
-  "serverHost": "example.aternos.me",
-  "serverPort": 12345,
-  "botUsername": "MyBot",
+  "serverHost": "jornadasupremas.aternos.me",
+  "serverPort": 34263,
+  "botUsername": "JornadasBOT",
   "botChunk": 1
 }
